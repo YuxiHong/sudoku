@@ -5,6 +5,8 @@ VisualStudioVersion = 17.3.32922.545
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "sudoku_console", "sudoku_console\sudoku_console.vcxproj", "{00B8F812-07C5-4BF2-A8FA-E69DF0EB366A}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "sudoku_mfc", "sudoku_mfc\Sudoku.vcxproj", "{4D6A9D7D-170B-487C-88C5-31BDB870B063}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -21,6 +23,14 @@ Global
 		{00B8F812-07C5-4BF2-A8FA-E69DF0EB366A}.Release|x64.Build.0 = Release|x64
 		{00B8F812-07C5-4BF2-A8FA-E69DF0EB366A}.Release|x86.ActiveCfg = Release|Win32
 		{00B8F812-07C5-4BF2-A8FA-E69DF0EB366A}.Release|x86.Build.0 = Release|Win32
+		{4D6A9D7D-170B-487C-88C5-31BDB870B063}.Debug|x64.ActiveCfg = Debug|x64
+		{4D6A9D7D-170B-487C-88C5-31BDB870B063}.Debug|x64.Build.0 = Debug|x64
+		{4D6A9D7D-170B-487C-88C5-31BDB870B063}.Debug|x86.ActiveCfg = Debug|Win32
+		{4D6A9D7D-170B-487C-88C5-31BDB870B063}.Debug|x86.Build.0 = Debug|Win32
+		{4D6A9D7D-170B-487C-88C5-31BDB870B063}.Release|x64.ActiveCfg = Release|x64
+		{4D6A9D7D-170B-487C-88C5-31BDB870B063}.Release|x64.Build.0 = Release|x64
+		{4D6A9D7D-170B-487C-88C5-31BDB870B063}.Release|x86.ActiveCfg = Release|Win32
+		{4D6A9D7D-170B-487C-88C5-31BDB870B063}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
